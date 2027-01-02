@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E2949"/>
+      <stop offset="52%" stop-color="#12182B"/>
+      <stop offset="100%" stop-color="#0A0E19"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="44%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#06B6D4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arcBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="arcCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="arcRose" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 底座圆角方标 -->
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#bg)"/>
+  <rect x="7" y="7" width="114" height="114" rx="27" fill="none" stroke="url(#rim)" stroke-width="2"/>
+  <circle cx="64" cy="62" r="52" fill="url(#glow)"/>
+
+  <!-- 轨道细环 -->
+  <circle cx="64" cy="64" r="37" fill="none" stroke="#93C5FD" stroke-opacity="0.14" stroke-width="1.6"/>
+
+  <!-- 三路汇聚流光弧（代表多平台融媒汇聚） -->
+  <!-- 左上 · 蓝流 -->
+  <path d="M 33 52 C 33 34, 48 25, 64 27 C 54 34, 48 44, 50 56 Z" fill="url(#arcBlue)" opacity="0.95"/>
+  <!-- 右上 · 青流 -->
+  <path d="M 73 27 C 90 31, 99 46, 95 64 C 89 53, 81 46, 69 47 Z" fill="url(#arcCyan)" opacity="0.95"/>
+  <!-- 下方 · 玫红流 -->
+  <path d="M 92 75 C 86 92, 69 101, 51 96 C 63 90, 71 82, 72 69 Z" fill="url(#arcRose)" opacity="0.95"/>
+  <!-- 左下衔接 · 靛青流 -->
+  <path d="M 42 92 C 30 82, 26 67, 32 54 C 37 64, 45 71, 56 72 Z" fill="url(#arcBlue)" opacity="0.58"/>
+
+  <!-- 三个外圈节点光点 -->
+  <circle cx="34" cy="45" r="4.5" fill="#93C5FD"/>
+  <circle cx="93" cy="46" r="4.5" fill="#67E8F9"/>
+  <circle cx="65" cy="98" r="4.5" fill="#FDA4AF"/>
+
+  <!-- 中心发布棱镜核心 -->
+  <rect x="43" y="43" width="42" height="42" rx="13" fill="#0F172A" fill-opacity="0.88" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.8"/>
+  <!-- 中心播放/分发三角 -->
+  <path d="M 58 54.5 L 74.5 64 L 58 73.5 Z" fill="url(#core)" stroke="url(#core)" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,16 @@
+# 本地登录态与隐私数据（绝不提交！）
+_profiles/
+_profiles_wv2/
+_state.json
+_analytics.json
+*.lnk
+启动融媒台.bat
+
+# Python / IDE 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.DS_Store
+Thumbs.db
